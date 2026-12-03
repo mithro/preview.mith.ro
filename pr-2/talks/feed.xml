@@ -1,0 +1,837 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Tim 'mithro' Ansell — Talks</title>
+    <link>https://preview.mith.ro/pr-2/talks/</link>
+    <atom:link href="https://preview.mith.ro/pr-2/talks/feed.xml" rel="self" type="application/rss+xml" />
+    <description>Talks and presentations by Tim 'mithro' Ansell — open source silicon, FPGAs, EDA and more.</description>
+    <language>en</language>
+    <lastBuildDate>Thu, 03 Dec 2026 15:10:32 +0000</lastBuildDate>
+    <item>
+      <title>wafer.space at TSRI 2026</title>
+      <link>https://preview.mith.ro/pr-2/talks/tsri26/</link>
+      <guid isPermaLink="false">mith.ro-talk-tsri26</guid>
+      <pubDate>Mon, 10 Aug 2026 00:00:00 +0000</pubDate>
+      <description>Taiwan Semiconductor Research Institute (TSRI), Tainan · 10 Aug 2026</description>
+    </item>
+    <item>
+      <title>wafer.space at COSCUP 2026</title>
+      <link>https://preview.mith.ro/pr-2/talks/coscup26/</link>
+      <guid isPermaLink="false">mith.ro-talk-coscup26</guid>
+      <pubDate>Sun, 09 Aug 2026 00:00:00 +0000</pubDate>
+      <description>COSCUP 2026 · 9 Aug 2026</description>
+    </item>
+    <item>
+      <title>wafer.space at Hackaday Europe 2026</title>
+      <link>https://preview.mith.ro/pr-2/talks/had26/</link>
+      <guid isPermaLink="false">mith.ro-talk-had26</guid>
+      <pubDate>Sat, 16 May 2026 00:00:00 +0000</pubDate>
+      <description>Hackaday Europe 2026 · 16 May 2026</description>
+    </item>
+    <item>
+      <title>wafer.space at Silicon Sprint AUC 2026</title>
+      <link>https://preview.mith.ro/pr-2/talks/auc26/</link>
+      <guid isPermaLink="false">mith.ro-talk-auc26</guid>
+      <pubDate>Mon, 06 Apr 2026 00:00:00 +0000</pubDate>
+      <description>Silicon Sprint AUC 2026 · 6 Apr 2026</description>
+    </item>
+    <item>
+      <title>wafer.space: silicon now $4 USD — get inspired by Run #1!</title>
+      <link>https://preview.mith.ro/pr-2/talks/hw26/</link>
+      <guid isPermaLink="false">mith.ro-talk-hw26</guid>
+      <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
+      <description>Hackware hardware meetup, Singapore · 2 Apr 2026 · recording: https://www.youtube.com/watch?v=t6Z0_Krhshc</description>
+    </item>
+    <item>
+      <title>wafer.space at Down Underflow 2026</title>
+      <link>https://preview.mith.ro/pr-2/talks/du26/</link>
+      <guid isPermaLink="false">mith.ro-talk-du26</guid>
+      <pubDate>Sat, 28 Feb 2026 00:00:00 +0000</pubDate>
+      <description>Down Underflow 2026 · 28 Feb 2026</description>
+    </item>
+    <item>
+      <title>wafer.space at Hackware 2025</title>
+      <link>https://preview.mith.ro/pr-2/talks/hw25/</link>
+      <guid isPermaLink="false">mith.ro-talk-hw25</guid>
+      <pubDate>Thu, 09 Oct 2025 00:00:00 +0000</pubDate>
+      <description>Hackware hardware meetup, Singapore · 9 Oct 2025</description>
+    </item>
+    <item>
+      <title>wafer.space: budget silicon manufacturing</title>
+      <link>https://preview.mith.ro/pr-2/talks/latchup25/</link>
+      <guid isPermaLink="false">mith.ro-talk-latchup25</guid>
+      <pubDate>Sat, 03 May 2025 00:00:00 +0000</pubDate>
+      <description>Latch-Up 2025, UC Santa Barbara · 3 May 2025</description>
+    </item>
+    <item>
+      <title>A brain dump on open source silicon (FPGAs, ASICs and similar)</title>
+      <link>https://preview.mith.ro/pr-2/talks/mithro-lbnl25/</link>
+      <guid isPermaLink="false">mith.ro-talk-mithro-lbnl25</guid>
+      <pubDate>Thu, 01 May 2025 00:00:00 +0000</pubDate>
+      <description>Lawrence Berkeley National Laboratory (LBNL) seminar · May 2025</description>
+    </item>
+    <item>
+      <title>So you wanna make a chip? Open source silicon</title>
+      <link>https://preview.mith.ro/pr-2/talks/open-silicon-fbx/</link>
+      <guid isPermaLink="false">mith.ro-talk-open-silicon-fbx</guid>
+      <pubDate>Fri, 14 Mar 2025 00:00:00 +0000</pubDate>
+      <description>Flashbots_X, San Francisco · 14 Mar 2025</description>
+    </item>
+    <item>
+      <title>So you wanna make a chip? Open source silicon</title>
+      <link>https://preview.mith.ro/pr-2/talks/open-silicon-dacc/</link>
+      <guid isPermaLink="false">mith.ro-talk-open-silicon-dacc</guid>
+      <pubDate>Thu, 13 Mar 2025 00:00:00 +0000</pubDate>
+      <description>&lt;d/acc day&gt; @ UC Berkeley · 13 Mar 2025</description>
+    </item>
+    <item>
+      <title>Open-source silicon enabling HEP-IC opportunities</title>
+      <link>https://preview.mith.ro/pr-2/talks/mithro-hepic24/</link>
+      <guid isPermaLink="false">mith.ro-talk-mithro-hepic24</guid>
+      <pubDate>Thu, 02 May 2024 00:00:00 +0000</pubDate>
+      <description>High Energy Physics IC Workshop (HEP-IC 2024), Brookhaven National Laboratory · 2 May 2024</description>
+    </item>
+    <item>
+      <title>Will open source design be the future direction?</title>
+      <link>https://preview.mith.ro/pr-2/talks/mithro-cicc24/</link>
+      <guid isPermaLink="false">mith.ro-talk-mithro-cicc24</guid>
+      <pubDate>Mon, 22 Apr 2024 00:00:00 +0000</pubDate>
+      <description>IEEE Custom Integrated Circuits Conference (CICC) 2024, Denver · 22 Apr 2024</description>
+    </item>
+    <item>
+      <title>Tim&#39;s silicon presentations</title>
+      <link>https://preview.mith.ro/pr-2/talks/tim-silicon-2024/</link>
+      <guid isPermaLink="false">mith.ro-talk-tim-silicon-2024</guid>
+      <pubDate>Fri, 19 Apr 2024 00:00:00 +0000</pubDate>
+      <description>Latch-Up 2024, MIT · 19 Apr 2024 · recording: https://www.youtube.com/watch?v=FDYfu0Mx__0</description>
+    </item>
+    <item>
+      <title>Education and workforce development</title>
+      <link>https://preview.mith.ro/pr-2/talks/goog-ic-edu/</link>
+      <guid isPermaLink="false">mith.ro-talk-goog-ic-edu</guid>
+      <pubDate>Thu, 01 Jun 2023 00:00:00 +0000</pubDate>
+      <description>Shareable talk · Jun 2023</description>
+    </item>
+    <item>
+      <title>Build custom silicon with Google!</title>
+      <link>https://preview.mith.ro/pr-2/talks/ispd23-goog/</link>
+      <guid isPermaLink="false">mith.ro-talk-ispd23-goog</guid>
+      <pubDate>Wed, 29 Mar 2023 00:00:00 +0000</pubDate>
+      <description>International Symposium on Physical Design 2023 (ISPD) · 29 Mar 2023</description>
+    </item>
+    <item>
+      <title>Why is Google investing in fully open source IC design and what is next?</title>
+      <link>https://preview.mith.ro/pr-2/talks/cf23-goog/</link>
+      <guid isPermaLink="false">mith.ro-talk-cf23-goog</guid>
+      <pubDate>Tue, 17 Jan 2023 00:00:00 +0000</pubDate>
+      <description>COINFLIPS Seminar Series · 17 Jan 2023</description>
+    </item>
+    <item>
+      <title>Build custom silicon with Google!</title>
+      <link>https://preview.mith.ro/pr-2/talks/vsdopen22-goog/</link>
+      <guid isPermaLink="false">mith.ro-talk-vsdopen22-goog</guid>
+      <pubDate>Sat, 15 Oct 2022 00:00:00 +0000</pubDate>
+      <description>VSDOpen Conference (2022) · 15 Oct 2022 · recording: https://youtu.be/ZeyBiUlsaCE?si=1dxo_td59_GGCdfR&amp;t=1967</description>
+    </item>
+    <item>
+      <title>SERDES, PIPE and protocols: a pathway to fully open source implementations</title>
+      <link>https://preview.mith.ro/pr-2/talks/open-pipe-talk/</link>
+      <guid isPermaLink="false">mith.ro-talk-open-pipe-talk</guid>
+      <pubDate>Tue, 11 Oct 2022 00:00:00 +0000</pubDate>
+      <description>Shareable talk · 11 Oct 2022</description>
+    </item>
+    <item>
+      <title>Open silicon science</title>
+      <link>https://preview.mith.ro/pr-2/talks/opensilicon-nist22/</link>
+      <guid isPermaLink="false">mith.ro-talk-opensilicon-nist22</guid>
+      <pubDate>Tue, 20 Sep 2022 00:00:00 +0000</pubDate>
+      <description>NIST Integrated Circuits for Metrology Workshop · 20 Sep 2022</description>
+    </item>
+    <item>
+      <title>Google, GlobalFoundries &amp; open source! What is happening and why should I care?</title>
+      <link>https://preview.mith.ro/pr-2/talks/gfu22-goog/</link>
+      <guid isPermaLink="false">mith.ro-talk-gfu22-goog</guid>
+      <pubDate>Wed, 31 Aug 2022 00:00:00 +0000</pubDate>
+      <description>GlobalFoundries University Calls · 31 Aug 2022</description>
+    </item>
+    <item>
+      <title>Open source hardware IP licensing</title>
+      <link>https://preview.mith.ro/pr-2/talks/rios22-ip-goog/</link>
+      <guid isPermaLink="false">mith.ro-talk-rios22-ip-goog</guid>
+      <pubDate>Thu, 30 Jun 2022 00:00:00 +0000</pubDate>
+      <description>RIOS Open-source hardware IP licensing and policy workshop · 30 Jun 2022</description>
+    </item>
+    <item>
+      <title>Why is Google investing in fully open source IC design and what is next?</title>
+      <link>https://preview.mith.ro/pr-2/talks/vlsi22-goog/</link>
+      <guid isPermaLink="false">mith.ro-talk-vlsi22-goog</guid>
+      <pubDate>Thu, 16 Jun 2022 00:00:00 +0000</pubDate>
+      <description>2022 IEEE Symposium on VLSI technology &amp; circuits · 16 Jun 2022</description>
+    </item>
+    <item>
+      <title>Latest statistics from Google&#39;s no-cost shuttle program for open source designs</title>
+      <link>https://preview.mith.ro/pr-2/talks/rvd22-sky130/</link>
+      <guid isPermaLink="false">mith.ro-talk-rvd22-sky130</guid>
+      <pubDate>Thu, 02 Jun 2022 00:00:00 +0000</pubDate>
+      <description>RISC-V Days Japan (2022 Spring) · 2 Jun 2022</description>
+    </item>
+    <item>
+      <title>Update on the SkyWater MPW program (and what is next?)</title>
+      <link>https://preview.mith.ro/pr-2/talks/mosak22-goog/</link>
+      <guid isPermaLink="false">mith.ro-talk-mosak22-goog</guid>
+      <pubDate>Fri, 29 Apr 2022 00:00:00 +0000</pubDate>
+      <description>Spring MOS-AK Workshop · 29 Apr 2022</description>
+    </item>
+    <item>
+      <title>Why is Google investing in fully open source IC design and what is next?</title>
+      <link>https://preview.mith.ro/pr-2/talks/spie22-goog/</link>
+      <guid isPermaLink="false">mith.ro-talk-spie22-goog</guid>
+      <pubDate>Mon, 25 Apr 2022 00:00:00 +0000</pubDate>
+      <description>SPIE: Advanced Lithography + Patterning · 25 Apr 2022</description>
+    </item>
+    <item>
+      <title>Why is Google investing in fully open source IC design and what is next?</title>
+      <link>https://preview.mith.ro/pr-2/talks/cicc22-edu-goog/</link>
+      <guid isPermaLink="false">mith.ro-talk-cicc22-edu-goog</guid>
+      <pubDate>Sun, 24 Apr 2022 00:00:00 +0000</pubDate>
+      <description>CICC 2022 Educational · 24 Apr 2022</description>
+    </item>
+    <item>
+      <title>SKY130 silicon realization program update</title>
+      <link>https://preview.mith.ro/pr-2/talks/sky130-update-apr22/</link>
+      <guid isPermaLink="false">mith.ro-talk-sky130-update-apr22</guid>
+      <pubDate>Tue, 19 Apr 2022 00:00:00 +0000</pubDate>
+      <description> · 19 Apr 2022</description>
+    </item>
+    <item>
+      <title>Latest statistics from Google&#39;s no-cost shuttle program for open source designs</title>
+      <link>https://preview.mith.ro/pr-2/talks/ca22-sky130/</link>
+      <guid isPermaLink="false">mith.ro-talk-ca22-sky130</guid>
+      <pubDate>Tue, 19 Apr 2022 00:00:00 +0000</pubDate>
+      <description>CHIPS Alliance Spring 2022 Update · 19 Apr 2022</description>
+    </item>
+    <item>
+      <title>Investing in fully open source silicon</title>
+      <link>https://preview.mith.ro/pr-2/talks/goog-um22/</link>
+      <guid isPermaLink="false">mith.ro-talk-goog-um22</guid>
+      <pubDate>Mon, 14 Mar 2022 00:00:00 +0000</pubDate>
+      <description>UMich - EECS 627 - VLSI Design II · 14 Mar 2022</description>
+    </item>
+    <item>
+      <title>Enabling new science using Google&#39;s investment in fully open source silicon</title>
+      <link>https://preview.mith.ro/pr-2/talks/goog-nsf22/</link>
+      <guid isPermaLink="false">mith.ro-talk-goog-nsf22</guid>
+      <pubDate>Mon, 07 Mar 2022 00:00:00 +0000</pubDate>
+      <description>Presentation to National Science Foundation Leadership · 7 Mar 2022</description>
+    </item>
+    <item>
+      <title>Google and open source hardware toolchains &amp; ecosystem</title>
+      <link>https://preview.mith.ro/pr-2/talks/op22-gtools/</link>
+      <guid isPermaLink="false">mith.ro-talk-op22-gtools</guid>
+      <pubDate>Fri, 04 Mar 2022 00:00:00 +0000</pubDate>
+      <description>OpenPOWER AI &amp; Cloud Virtual University · 4 Mar 2022 · recording: https://youtu.be/l5HcuX8MH6Y</description>
+    </item>
+    <item>
+      <title>Microelectronics workforce development workshop</title>
+      <link>https://preview.mith.ro/pr-2/talks/suny22-goog/</link>
+      <guid isPermaLink="false">mith.ro-talk-suny22-goog</guid>
+      <pubDate>Thu, 03 Feb 2022 00:00:00 +0000</pubDate>
+      <description>Microelectronics Workforce Development Workshop (SUNY) · 3 Feb 2022</description>
+    </item>
+    <item>
+      <title>Enabling new science using Google&#39;s investment in fully open source silicon</title>
+      <link>https://preview.mith.ro/pr-2/talks/goog-nist21/</link>
+      <guid isPermaLink="false">mith.ro-talk-goog-nist21</guid>
+      <pubDate>Fri, 17 Dec 2021 00:00:00 +0000</pubDate>
+      <description>NIST PML Alternative Computing Group · 17 Dec 2021</description>
+    </item>
+    <item>
+      <title>Open down to the transistor: a fully open source, manufacturable PDK for a 130nm process</title>
+      <link>https://preview.mith.ro/pr-2/talks/oto21-sky130/</link>
+      <guid isPermaLink="false">mith.ro-talk-oto21-sky130</guid>
+      <pubDate>Sat, 06 Nov 2021 00:00:00 +0000</pubDate>
+      <description>OpenTapeOut 2021 · 6 Nov 2021 · recording: https://youtu.be/R00yuqMYqZQ</description>
+    </item>
+    <item>
+      <title>A fully FOSS memory controller with LPDDR4/5 support for FPGAs and ASICs</title>
+      <link>https://preview.mith.ro/pr-2/talks/ops21-litedram/</link>
+      <guid isPermaLink="false">mith.ro-talk-ops21-litedram</guid>
+      <pubDate>Thu, 28 Oct 2021 00:00:00 +0000</pubDate>
+      <description>OpenPOWER Summit 2021 · 28 Oct 2021 · recording: https://youtu.be/_7jSh04LzhA</description>
+    </item>
+    <item>
+      <title>NSF IC education workshop</title>
+      <link>https://preview.mith.ro/pr-2/talks/nsf-edu-2021/</link>
+      <guid isPermaLink="false">mith.ro-talk-nsf-edu-2021</guid>
+      <pubDate>Fri, 15 Oct 2021 00:00:00 +0000</pubDate>
+      <description>NSF IC Research, Education, and Workforce Development Workshop · 15 Oct 2021</description>
+    </item>
+    <item>
+      <title>Open down to the transistor: a fully open source, manufacturable PDK for a 130nm process</title>
+      <link>https://preview.mith.ro/pr-2/talks/esscirc21-sky130-v2/</link>
+      <guid isPermaLink="false">mith.ro-talk-esscirc21-sky130-v2</guid>
+      <pubDate>Tue, 21 Sep 2021 00:00:00 +0000</pubDate>
+      <description>ESSCIRC ESSDERC 2021 · 21 Sep 2021</description>
+    </item>
+    <item>
+      <title>Open down to the transistor: a fully open source, manufacturable PDK for a 130nm process</title>
+      <link>https://preview.mith.ro/pr-2/talks/esscxxrc21-sky130/</link>
+      <guid isPermaLink="false">mith.ro-talk-esscxxrc21-sky130</guid>
+      <pubDate>Tue, 21 Sep 2021 00:00:00 +0000</pubDate>
+      <description>ESSCIRC ESSDERC 2021 · 21 Sep 2021</description>
+    </item>
+    <item>
+      <title>Open down to the transistor: a fully open source, manufacturable PDK for a 130nm process</title>
+      <link>https://preview.mith.ro/pr-2/talks/sbcci21-sky130/</link>
+      <guid isPermaLink="false">mith.ro-talk-sbcci21-sky130</guid>
+      <pubDate>Mon, 23 Aug 2021 00:00:00 +0000</pubDate>
+      <description>SBCCI 2021 · 23 Aug 2021</description>
+    </item>
+    <item>
+      <title>Discussion panel: the open way for making chips and its impact!</title>
+      <link>https://preview.mith.ro/pr-2/talks/coscup21-panel/</link>
+      <guid isPermaLink="false">mith.ro-talk-coscup21-panel</guid>
+      <pubDate>Sun, 01 Aug 2021 00:00:00 +0000</pubDate>
+      <description>COSCUP x RubyConfTW 2021 · 1 Aug 2021 · recording: https://youtu.be/2vPqqKYUebE</description>
+    </item>
+    <item>
+      <title>Open down to the transistor: a fully open source, manufacturable PDK for a 130nm process</title>
+      <link>https://preview.mith.ro/pr-2/talks/coscup21-sky130/</link>
+      <guid isPermaLink="false">mith.ro-talk-coscup21-sky130</guid>
+      <pubDate>Sun, 01 Aug 2021 00:00:00 +0000</pubDate>
+      <description>COSCUP x RubyConfTW 2021 · 1 Aug 2021 · recording: https://youtu.be/ENi6FZsojeA</description>
+    </item>
+    <item>
+      <title>Google and open source hardware toolchains &amp; ecosystem</title>
+      <link>https://preview.mith.ro/pr-2/talks/opf21-ght/</link>
+      <guid isPermaLink="false">mith.ro-talk-opf21-ght</guid>
+      <pubDate>Wed, 09 Jun 2021 00:00:00 +0000</pubDate>
+      <description>OpenPower LinkedIn Live Event · 9 Jun 2021 · recording: https://youtu.be/8HFhnvKmxn4</description>
+    </item>
+    <item>
+      <title>Google and open source hardware toolchains &amp; ecosystem</title>
+      <link>https://preview.mith.ro/pr-2/talks/byu21-goog/</link>
+      <guid isPermaLink="false">mith.ro-talk-byu21-goog</guid>
+      <pubDate>Tue, 01 Jun 2021 00:00:00 +0000</pubDate>
+      <description>BYU 2021 · Jun 2021</description>
+    </item>
+    <item>
+      <title>Democratizing IC design: fully open silicon down to the transistor</title>
+      <link>https://preview.mith.ro/pr-2/talks/sscd21-sky130/</link>
+      <guid isPermaLink="false">mith.ro-talk-sscd21-sky130</guid>
+      <pubDate>Wed, 07 Apr 2021 00:00:00 +0000</pubDate>
+      <description>Solid-State Circuits Directions Workshop · 7 Apr 2021</description>
+    </item>
+    <item>
+      <title>Fully open silicon down to the transistor</title>
+      <link>https://preview.mith.ro/pr-2/talks/ca21-sky130/</link>
+      <guid isPermaLink="false">mith.ro-talk-ca21-sky130</guid>
+      <pubDate>Tue, 30 Mar 2021 00:00:00 +0000</pubDate>
+      <description>CHIPS Alliance Spring Workshop · 30 Mar 2021</description>
+    </item>
+    <item>
+      <title>The missing pieces of open design enablement: a recent history of Google efforts</title>
+      <link>https://preview.mith.ro/pr-2/talks/cae21-goog-miss/</link>
+      <guid isPermaLink="false">mith.ro-talk-cae21-goog-miss</guid>
+      <pubDate>Fri, 12 Mar 2021 00:00:00 +0000</pubDate>
+      <description>Argentine Conference on Electronics (CAE) Summit · 12 Mar 2021 · recording: https://youtu.be/l5-nj1_VV8Y</description>
+    </item>
+    <item>
+      <title>Open silicon summary</title>
+      <link>https://preview.mith.ro/pr-2/talks/eri21-opensilicon/</link>
+      <guid isPermaLink="false">mith.ro-talk-eri21-opensilicon</guid>
+      <pubDate>Mon, 01 Feb 2021 00:00:00 +0000</pubDate>
+      <description>DARPA ERI POSH + IDEA Integration Exercise 2021 · Feb 2021</description>
+    </item>
+    <item>
+      <title>The missing pieces of open design enablement: a recent history of Google efforts</title>
+      <link>https://preview.mith.ro/pr-2/talks/rios21-goog-miss/</link>
+      <guid isPermaLink="false">mith.ro-talk-rios21-goog-miss</guid>
+      <pubDate>Wed, 27 Jan 2021 00:00:00 +0000</pubDate>
+      <description>RIOS21 Summit · 27 Jan 2021</description>
+    </item>
+    <item>
+      <title>Micro/nano circuits foundry session</title>
+      <link>https://preview.mith.ro/pr-2/talks/nsf20-foundry/</link>
+      <guid isPermaLink="false">mith.ro-talk-nsf20-foundry</guid>
+      <pubDate>Wed, 16 Dec 2020 00:00:00 +0000</pubDate>
+      <description>NSF 2020 Micro/Nano Circuits Workshop, Foundry Session · 16 Dec 2020</description>
+    </item>
+    <item>
+      <title>google/skywater-pdk: a manufacturable open source 130nm PDK</title>
+      <link>https://preview.mith.ro/pr-2/talks/rvs20-sky130/</link>
+      <guid isPermaLink="false">mith.ro-talk-rvs20-sky130</guid>
+      <pubDate>Tue, 01 Dec 2020 00:00:00 +0000</pubDate>
+      <description>RISC-V Summit 2020 · Dec 2020 · recording: https://youtu.be/N9ovAYC5_QY</description>
+    </item>
+    <item>
+      <title>The missing pieces of open design enablement: a recent history of Google efforts</title>
+      <link>https://preview.mith.ro/pr-2/talks/iccad20-goog-miss/</link>
+      <guid isPermaLink="false">mith.ro-talk-iccad20-goog-miss</guid>
+      <pubDate>Tue, 03 Nov 2020 00:00:00 +0000</pubDate>
+      <description>ICCAD20 · 3 Nov 2020 · recording: https://bit.ly/iccad20-goog-miss-video</description>
+    </item>
+    <item>
+      <title>google/skywater-pdk: a manufacturable open source 130nm PDK</title>
+      <link>https://preview.mith.ro/pr-2/talks/du20-sky130/</link>
+      <guid isPermaLink="false">mith.ro-talk-du20-sky130</guid>
+      <pubDate>Tue, 30 Jun 2020 00:00:00 +0000</pubDate>
+      <description>FOSSi Foundation Dialup Talk Series · 30 Jun 2020 · recording: https://youtu.be/EczW2IWdnOM</description>
+    </item>
+    <item>
+      <title>3 talks for the price of 1!</title>
+      <link>https://preview.mith.ro/pr-2/talks/lca20-3talks/</link>
+      <guid isPermaLink="false">mith.ro-talk-lca20-3talks</guid>
+      <pubDate>Mon, 13 Jan 2020 00:00:00 +0000</pubDate>
+      <description>LCA 2020 · 13 Jan 2020 · recording: https://youtu.be/jygZtVzbcek</description>
+    </item>
+    <item>
+      <title>ERI POSH + IDEA integration exercise</title>
+      <link>https://preview.mith.ro/pr-2/talks/eri20-integration/</link>
+      <guid isPermaLink="false">mith.ro-talk-eri20-integration</guid>
+      <pubDate>Wed, 01 Jan 2020 00:00:00 +0000</pubDate>
+      <description>DARPA ERI POSH &amp; Integration Exercise Jan 2020 · Jan 2020</description>
+    </item>
+    <item>
+      <title>Update on the open source PDK &amp; shuttle program</title>
+      <link>https://preview.mith.ro/pr-2/talks/eri20-sky130/</link>
+      <guid isPermaLink="false">mith.ro-talk-eri20-sky130</guid>
+      <pubDate>Wed, 01 Jan 2020 00:00:00 +0000</pubDate>
+      <description>DARPA ERI POSH &amp; Integration Exercise Jan 2020 · Jan 2020</description>
+    </item>
+    <item>
+      <title>Fomu: Python, RISC-V and FPGA in your USB port</title>
+      <link>https://preview.mith.ro/pr-2/talks/rvs19-fomu/</link>
+      <guid isPermaLink="false">mith.ro-talk-rvs19-fomu</guid>
+      <pubDate>Thu, 12 Dec 2019 00:00:00 +0000</pubDate>
+      <description>RISC-V Summit 2019 — with Sean &#39;xobs&#39; Cross &amp; Michael Gielda · 12 Dec 2019 · recording: https://youtu.be/bNCH-AK1UPw</description>
+    </item>
+    <item>
+      <title>Xilinx Series 7 FPGAs now have a fully open source toolchain!</title>
+      <link>https://preview.mith.ro/pr-2/talks/had19-symbiflow/</link>
+      <guid isPermaLink="false">mith.ro-talk-had19-symbiflow</guid>
+      <pubDate>Sun, 17 Nov 2019 00:00:00 +0000</pubDate>
+      <description>HAD2019 · 17 Nov 2019 · recording: https://youtu.be/EHePto95qoE</description>
+    </item>
+    <item>
+      <title>Status of Artix-7 support in SymbiFlow</title>
+      <link>https://preview.mith.ro/pr-2/talks/orconf19-artix7/</link>
+      <guid isPermaLink="false">mith.ro-talk-orconf19-artix7</guid>
+      <pubDate>Sat, 28 Sep 2019 00:00:00 +0000</pubDate>
+      <description>OrConf19 · 28 Sep 2019 · recording: https://youtu.be/V7jdYMOC9VM</description>
+    </item>
+    <item>
+      <title>Yosys synthesis improvements</title>
+      <link>https://preview.mith.ro/pr-2/talks/orconf19-yosys/</link>
+      <guid isPermaLink="false">mith.ro-talk-orconf19-yosys</guid>
+      <pubDate>Sun, 01 Sep 2019 00:00:00 +0000</pubDate>
+      <description>ORConf 2019 (Bordeaux) · Sep 2019</description>
+    </item>
+    <item>
+      <title>Fomu: an FPGA inside your USB port!</title>
+      <link>https://preview.mith.ro/pr-2/talks/fomu-camp19/</link>
+      <guid isPermaLink="false">mith.ro-talk-fomu-camp19</guid>
+      <pubDate>Wed, 21 Aug 2019 00:00:00 +0000</pubDate>
+      <description>CCCamp19 — with Sean &#39;xobs&#39; Cross · 21 Aug 2019 · recording: https://youtu.be/rBfC-oxvaqM</description>
+    </item>
+    <item>
+      <title>Tim has too many projects</title>
+      <link>https://preview.mith.ro/pr-2/talks/timtoomany-pyo19/</link>
+      <guid isPermaLink="false">mith.ro-talk-timtoomany-pyo19</guid>
+      <pubDate>Sat, 27 Jul 2019 00:00:00 +0000</pubDate>
+      <description>PyOhio19 · 27 Jul 2019</description>
+    </item>
+    <item>
+      <title>Open source 101</title>
+      <link>https://preview.mith.ro/pr-2/talks/eri19-foss101/</link>
+      <guid isPermaLink="false">mith.ro-talk-eri19-foss101</guid>
+      <pubDate>Wed, 17 Jul 2019 00:00:00 +0000</pubDate>
+      <description>DARPA ERI Summit · 17 Jul 2019</description>
+    </item>
+    <item>
+      <title>Open source 102</title>
+      <link>https://preview.mith.ro/pr-2/talks/eri19-foss102/</link>
+      <guid isPermaLink="false">mith.ro-talk-eri19-foss102</guid>
+      <pubDate>Wed, 17 Jul 2019 00:00:00 +0000</pubDate>
+      <description>DARPA ERI Summit · 17 Jul 2019</description>
+    </item>
+    <item>
+      <title>SymbiFlow + POSH/IDEA panel</title>
+      <link>https://preview.mith.ro/pr-2/talks/eri19-panel/</link>
+      <guid isPermaLink="false">mith.ro-talk-eri19-panel</guid>
+      <pubDate>Mon, 01 Jul 2019 00:00:00 +0000</pubDate>
+      <description>DARPA ERI Summit 2019 - POSH/IDEA Panel · Jul 2019</description>
+    </item>
+    <item>
+      <title>Tim has too many projects</title>
+      <link>https://preview.mith.ro/pr-2/talks/latchup19-projects/</link>
+      <guid isPermaLink="false">mith.ro-talk-latchup19-projects</guid>
+      <pubDate>Sun, 05 May 2019 00:00:00 +0000</pubDate>
+      <description>Latch-Up 2019 · 5 May 2019 · recording: https://youtu.be/v7WrTmexod0</description>
+    </item>
+    <item>
+      <title>SymbiFlow – finally the GCC of FPGAs!</title>
+      <link>https://preview.mith.ro/pr-2/talks/lca19-symbiflow/</link>
+      <guid isPermaLink="false">mith.ro-talk-lca19-symbiflow</guid>
+      <pubDate>Thu, 24 Jan 2019 00:00:00 +0000</pubDate>
+      <description>LCA2019 · 24 Jan 2019 · recording: https://youtu.be/-xyAauPa__s</description>
+    </item>
+    <item>
+      <title>I&#39;m Tomu: a microprocessor which fits inside your USB port</title>
+      <link>https://preview.mith.ro/pr-2/talks/lca19-tomu/</link>
+      <guid isPermaLink="false">mith.ro-talk-lca19-tomu</guid>
+      <pubDate>Mon, 21 Jan 2019 00:00:00 +0000</pubDate>
+      <description>LCA2019 · 21 Jan 2019</description>
+    </item>
+    <item>
+      <title>Snakes and rabbits: how CCC shaped an open hardware success</title>
+      <link>https://preview.mith.ro/pr-2/talks/35c3-snakes-rabbits/</link>
+      <guid isPermaLink="false">mith.ro-talk-35c3-snakes-rabbits</guid>
+      <pubDate>Fri, 28 Dec 2018 00:00:00 +0000</pubDate>
+      <description>35C3 — with Andrew &#39;bunnie&#39; Huang · 28 Dec 2018 · recording: https://youtu.be/AlmVxR0417c</description>
+    </item>
+    <item>
+      <title>SymbiFlow – finally the GCC of FPGAs!</title>
+      <link>https://preview.mith.ro/pr-2/talks/35c3-symbiflow/</link>
+      <guid isPermaLink="false">mith.ro-talk-35c3-symbiflow</guid>
+      <pubDate>Fri, 28 Dec 2018 00:00:00 +0000</pubDate>
+      <description>35C3 · 28 Dec 2018 · recording: https://youtu.be/5RryRQ1Rr0M</description>
+    </item>
+    <item>
+      <title>I&#39;m Tomu: a microprocessor which fits inside your USB port</title>
+      <link>https://preview.mith.ro/pr-2/talks/supercon18-tomu/</link>
+      <guid isPermaLink="false">mith.ro-talk-supercon18-tomu</guid>
+      <pubDate>Sat, 03 Nov 2018 00:00:00 +0000</pubDate>
+      <description>HackADay SuperCon 2018 · 3 Nov 2018 · recording: https://youtu.be/ZOMLzuNyWac</description>
+    </item>
+    <item>
+      <title>Tim has too many projects (RISC-V edition)</title>
+      <link>https://preview.mith.ro/pr-2/talks/projects-riscv18/</link>
+      <guid isPermaLink="false">mith.ro-talk-projects-riscv18</guid>
+      <pubDate>Thu, 01 Nov 2018 00:00:00 +0000</pubDate>
+      <description> · Nov 2018</description>
+    </item>
+    <item>
+      <title>FuPy: FPGAs and MicroPython!</title>
+      <link>https://preview.mith.ro/pr-2/talks/sfpython18-fupy/</link>
+      <guid isPermaLink="false">mith.ro-talk-sfpython18-fupy</guid>
+      <pubDate>Wed, 10 Oct 2018 00:00:00 +0000</pubDate>
+      <description>SF Python meetup (San Francisco) · 10 Oct 2018</description>
+    </item>
+    <item>
+      <title>An update on SymbiFlow, a multiplatform FPGA project</title>
+      <link>https://preview.mith.ro/pr-2/talks/orconf18-symbiflow/</link>
+      <guid isPermaLink="false">mith.ro-talk-orconf18-symbiflow</guid>
+      <pubDate>Sat, 22 Sep 2018 00:00:00 +0000</pubDate>
+      <description>OrConf 2018 · 22 Sep 2018 · recording: https://youtu.be/CI1lpbt2Hz8</description>
+    </item>
+    <item>
+      <title>FuPy: FPGAs and MicroPython!</title>
+      <link>https://preview.mith.ro/pr-2/talks/fupy18/</link>
+      <guid isPermaLink="false">mith.ro-talk-fupy18</guid>
+      <pubDate>Wed, 01 Aug 2018 00:00:00 +0000</pubDate>
+      <description>PyCon AU 2018 · Aug 2018</description>
+    </item>
+    <item>
+      <title>Eating rabbits: a guide to using Python to conquer FPGA video systems</title>
+      <link>https://preview.mith.ro/pr-2/talks/teardown18-rabbits/</link>
+      <guid isPermaLink="false">mith.ro-talk-teardown18-rabbits</guid>
+      <pubDate>Sat, 12 May 2018 00:00:00 +0000</pubDate>
+      <description>Teardown · 12 May 2018 · recording: https://youtu.be/181-roBM0tI</description>
+    </item>
+    <item>
+      <title>Using Python to create FPGA-based hardware to record FOSS conferences!</title>
+      <link>https://preview.mith.ro/pr-2/talks/hddg28-pyhardware/</link>
+      <guid isPermaLink="false">mith.ro-talk-hddg28-pyhardware</guid>
+      <pubDate>Thu, 22 Mar 2018 00:00:00 +0000</pubDate>
+      <description>HDDG 28 · 22 Mar 2018 · recording: https://youtu.be/kESljxjnzTM</description>
+    </item>
+    <item>
+      <title>FPGA miniconf introduction</title>
+      <link>https://preview.mith.ro/pr-2/talks/lca18-fpga-intro/</link>
+      <guid isPermaLink="false">mith.ro-talk-lca18-fpga-intro</guid>
+      <pubDate>Tue, 23 Jan 2018 00:00:00 +0000</pubDate>
+      <description>LCA2018 · 23 Jan 2018</description>
+    </item>
+    <item>
+      <title>LED flashing</title>
+      <link>https://preview.mith.ro/pr-2/talks/lca18-ledflash/</link>
+      <guid isPermaLink="false">mith.ro-talk-lca18-ledflash</guid>
+      <pubDate>Tue, 23 Jan 2018 00:00:00 +0000</pubDate>
+      <description>LCA2018 · 23 Jan 2018</description>
+    </item>
+    <item>
+      <title>Being an effective FPGA developer</title>
+      <link>https://preview.mith.ro/pr-2/talks/lca18-fpgadev/</link>
+      <guid isPermaLink="false">mith.ro-talk-lca18-fpgadev</guid>
+      <pubDate>Tue, 23 Jan 2018 00:00:00 +0000</pubDate>
+      <description>LCA2018 · 23 Jan 2018</description>
+    </item>
+    <item>
+      <title>Love Rusty 3K</title>
+      <link>https://preview.mith.ro/pr-2/talks/lca18-loverusty3k/</link>
+      <guid isPermaLink="false">mith.ro-talk-lca18-loverusty3k</guid>
+      <pubDate>Tue, 23 Jan 2018 00:00:00 +0000</pubDate>
+      <description>LCA2018 · 23 Jan 2018</description>
+    </item>
+    <item>
+      <title>MicroPython on FPGAs</title>
+      <link>https://preview.mith.ro/pr-2/talks/fupy-pycon2017/</link>
+      <guid isPermaLink="false">mith.ro-talk-fupy-pycon2017</guid>
+      <pubDate>Sat, 05 Aug 2017 00:00:00 +0000</pubDate>
+      <description>PyCon AU 2017 · 5 Aug 2017</description>
+    </item>
+    <item>
+      <title>Using Python to create hardware to record FOSS conferences!</title>
+      <link>https://preview.mith.ro/pr-2/talks/pyconau17-pyhardware/</link>
+      <guid isPermaLink="false">mith.ro-talk-pyconau17-pyhardware</guid>
+      <pubDate>Fri, 04 Aug 2017 00:00:00 +0000</pubDate>
+      <description>PyCon AU 2017 · 4 Aug 2017 · recording: https://youtu.be/zdLiI-XLTcI</description>
+    </item>
+    <item>
+      <title>Cool and awesome projects you should work on! (aka Tim has too many projects)</title>
+      <link>https://preview.mith.ro/pr-2/talks/lca17-projects/</link>
+      <guid isPermaLink="false">mith.ro-talk-lca17-projects</guid>
+      <pubDate>Fri, 20 Jan 2017 00:00:00 +0000</pubDate>
+      <description>LCA2017 · 20 Jan 2017</description>
+    </item>
+    <item>
+      <title>Using Python to create hardware to record FOSS conferences!</title>
+      <link>https://preview.mith.ro/pr-2/talks/lca17-pyhardware/</link>
+      <guid isPermaLink="false">mith.ro-talk-lca17-pyhardware</guid>
+      <pubDate>Thu, 19 Jan 2017 00:00:00 +0000</pubDate>
+      <description>LCA2017 · 19 Jan 2017 · recording: https://youtu.be/MkVX_mh5dOU</description>
+    </item>
+    <item>
+      <title>I&#39;m Tomu: a microprocessor which fits inside your USB port</title>
+      <link>https://preview.mith.ro/pr-2/talks/tomu-lca2017/</link>
+      <guid isPermaLink="false">mith.ro-talk-tomu-lca2017</guid>
+      <pubDate>Tue, 17 Jan 2017 00:00:00 +0000</pubDate>
+      <description>LCA2017 · 17 Jan 2017</description>
+    </item>
+    <item>
+      <title>I&#39;m Tomu: a microprocessor which fits inside your USB port</title>
+      <link>https://preview.mith.ro/pr-2/talks/33c3-tomu/</link>
+      <guid isPermaLink="false">mith.ro-talk-33c3-tomu</guid>
+      <pubDate>Thu, 29 Dec 2016 00:00:00 +0000</pubDate>
+      <description>33C3 · 29 Dec 2016</description>
+    </item>
+    <item>
+      <title>Dissecting HDMI: developing open, FPGA-based capture hardware for conference &amp; user group recording</title>
+      <link>https://preview.mith.ro/pr-2/talks/33c3-hdmi/</link>
+      <guid isPermaLink="false">mith.ro-talk-33c3-hdmi</guid>
+      <pubDate>Thu, 29 Dec 2016 00:00:00 +0000</pubDate>
+      <description>33C3 · 29 Dec 2016 · recording: https://youtu.be/yqYBcZzMPGQ</description>
+    </item>
+    <item>
+      <title>I&#39;m Tomu: a microprocessor which fits inside your USB port</title>
+      <link>https://preview.mith.ro/pr-2/talks/33c3-tomu-orig/</link>
+      <guid isPermaLink="false">mith.ro-talk-33c3-tomu-orig</guid>
+      <pubDate>Thu, 29 Dec 2016 00:00:00 +0000</pubDate>
+      <description>33C3 · 29 Dec 2016</description>
+    </item>
+    <item>
+      <title>Cool and awesome projects you should work on! (aka Tim has too many projects)</title>
+      <link>https://preview.mith.ro/pr-2/talks/tt16-projects/</link>
+      <guid isPermaLink="false">mith.ro-talk-tt16-projects</guid>
+      <pubDate>Thu, 01 Dec 2016 00:00:00 +0000</pubDate>
+      <description>TT2016 · Dec 2016</description>
+    </item>
+    <item>
+      <title>I&#39;m Tomu: a microprocessor which fits inside your USB port</title>
+      <link>https://preview.mith.ro/pr-2/talks/tt16-tomu/</link>
+      <guid isPermaLink="false">mith.ro-talk-tt16-tomu</guid>
+      <pubDate>Thu, 01 Dec 2016 00:00:00 +0000</pubDate>
+      <description>TT2016 · Dec 2016</description>
+    </item>
+    <item>
+      <title>HDMI, Python and FPGAs</title>
+      <link>https://preview.mith.ro/pr-2/talks/tt16-hdmi/</link>
+      <guid isPermaLink="false">mith.ro-talk-tt16-hdmi</guid>
+      <pubDate>Thu, 01 Dec 2016 00:00:00 +0000</pubDate>
+      <description>TT2016 · Dec 2016</description>
+    </item>
+    <item>
+      <title>I&#39;m Tomu: a microprocessor which fits inside your USB port</title>
+      <link>https://preview.mith.ro/pr-2/talks/cryptoparty16-tomu/</link>
+      <guid isPermaLink="false">mith.ro-talk-cryptoparty16-tomu</guid>
+      <pubDate>Sat, 01 Oct 2016 00:00:00 +0000</pubDate>
+      <description>CyptoParty, Sydney · Oct 2016</description>
+    </item>
+    <item>
+      <title>Debugging HDMI &amp; other tales from developing conference capture hardware</title>
+      <link>https://preview.mith.ro/pr-2/talks/hdmi-pyconau2016/</link>
+      <guid isPermaLink="false">mith.ro-talk-hdmi-pyconau2016</guid>
+      <pubDate>Sun, 14 Aug 2016 00:00:00 +0000</pubDate>
+      <description>PyCon AU 2016 · 14 Aug 2016</description>
+    </item>
+    <item>
+      <title>Designing hardware with Python</title>
+      <link>https://preview.mith.ro/pr-2/talks/pyconau16-pyhardware/</link>
+      <guid isPermaLink="false">mith.ro-talk-pyconau16-pyhardware</guid>
+      <pubDate>Sat, 13 Aug 2016 00:00:00 +0000</pubDate>
+      <description>PyCon AU 2016 · 13 Aug 2016 · recording: https://youtu.be/wNantzHGxIs</description>
+    </item>
+    <item>
+      <title>TimVideos, HDMI2USB and WebRTC</title>
+      <link>https://preview.mith.ro/pr-2/talks/webrtc15-hdmi2usb/</link>
+      <guid isPermaLink="false">mith.ro-talk-webrtc15-hdmi2usb</guid>
+      <pubDate>Mon, 19 Oct 2015 00:00:00 +0000</pubDate>
+      <description>WebRTC Sydney Meetup · 19 Oct 2015 · recording: https://youtu.be/ERQ5tElpxe0</description>
+    </item>
+    <item>
+      <title>Designing hardware with Python</title>
+      <link>https://preview.mith.ro/pr-2/talks/sypy15-pyhardware/</link>
+      <guid isPermaLink="false">mith.ro-talk-sypy15-pyhardware</guid>
+      <pubDate>Thu, 01 Oct 2015 00:00:00 +0000</pubDate>
+      <description>SyPy (Sydney Python User Group) · 1 Oct 2015 · recording: https://youtu.be/Bxkz6XSiB3Y</description>
+    </item>
+    <item>
+      <title>Tim has too many projects</title>
+      <link>https://preview.mith.ro/pr-2/talks/debconf15-projects/</link>
+      <guid isPermaLink="false">mith.ro-talk-debconf15-projects</guid>
+      <pubDate>Thu, 20 Aug 2015 00:00:00 +0000</pubDate>
+      <description>DebConf15 · 20 Aug 2015</description>
+    </item>
+    <item>
+      <title>Tim has too many projects</title>
+      <link>https://preview.mith.ro/pr-2/talks/camp15-projects/</link>
+      <guid isPermaLink="false">mith.ro-talk-camp15-projects</guid>
+      <pubDate>Fri, 14 Aug 2015 00:00:00 +0000</pubDate>
+      <description>CCCamp15 · 14 Aug 2015 · recording: https://youtu.be/eR4i-XJDGCM</description>
+    </item>
+    <item>
+      <title>Tim has too many projects</title>
+      <link>https://preview.mith.ro/pr-2/talks/pyconau15-projects/</link>
+      <guid isPermaLink="false">mith.ro-talk-pyconau15-projects</guid>
+      <pubDate>Sat, 01 Aug 2015 00:00:00 +0000</pubDate>
+      <description>PyCon AU 2015 · 1 Aug 2015</description>
+    </item>
+    <item>
+      <title>Why you should use KiCad</title>
+      <link>https://preview.mith.ro/pr-2/talks/kicad15/</link>
+      <guid isPermaLink="false">mith.ro-talk-kicad15</guid>
+      <pubDate>Tue, 13 Jan 2015 00:00:00 +0000</pubDate>
+      <description>LCA2015 Open Hardware Miniconf · 13 Jan 2015</description>
+    </item>
+    <item>
+      <title>Tim has too many projects</title>
+      <link>https://preview.mith.ro/pr-2/talks/pyconau14-projects/</link>
+      <guid isPermaLink="false">mith.ro-talk-pyconau14-projects</guid>
+      <pubDate>Sun, 03 Aug 2014 00:00:00 +0000</pubDate>
+      <description>PyCon AU 2014 · 3 Aug 2014 · recording: https://youtu.be/io9P5fZdqcE</description>
+    </item>
+    <item>
+      <title>Other things!</title>
+      <link>https://preview.mith.ro/pr-2/talks/lca14-other/</link>
+      <guid isPermaLink="false">mith.ro-talk-lca14-other</guid>
+      <pubDate>Fri, 10 Jan 2014 00:00:00 +0000</pubDate>
+      <description>LCA 2014 · 10 Jan 2014</description>
+    </item>
+    <item>
+      <title>slidelint: a presentation proofreader</title>
+      <link>https://preview.mith.ro/pr-2/talks/lca14-slidelint/</link>
+      <guid isPermaLink="false">mith.ro-talk-lca14-slidelint</guid>
+      <pubDate>Fri, 10 Jan 2014 00:00:00 +0000</pubDate>
+      <description>LCA 2014 · 10 Jan 2014 · recording: https://youtu.be/1bkbyfP--BM</description>
+    </item>
+    <item>
+      <title>linux.conf.au and TimVideos: live streaming</title>
+      <link>https://preview.mith.ro/pr-2/talks/lca14-streaming/</link>
+      <guid isPermaLink="false">mith.ro-talk-lca14-streaming</guid>
+      <pubDate>Tue, 07 Jan 2014 00:00:00 +0000</pubDate>
+      <description>LCA 2014 · 7 Jan 2014 · recording: https://youtu.be/jtuzEQaG0Vc</description>
+    </item>
+    <item>
+      <title>Other things!</title>
+      <link>https://preview.mith.ro/pr-2/talks/pyconau13-other/</link>
+      <guid isPermaLink="false">mith.ro-talk-pyconau13-other</guid>
+      <pubDate>Sun, 07 Jul 2013 00:00:00 +0000</pubDate>
+      <description>PyCon AU 2013 · 7 Jul 2013</description>
+    </item>
+    <item>
+      <title>10 projects, 5 minutes</title>
+      <link>https://preview.mith.ro/pr-2/talks/pyconau13-projects/</link>
+      <guid isPermaLink="false">mith.ro-talk-pyconau13-projects</guid>
+      <pubDate>Sat, 06 Jul 2013 00:00:00 +0000</pubDate>
+      <description>PyCon AU 2013 · 6 Jul 2013</description>
+    </item>
+    <item>
+      <title>Fun with GStreamer pipelines!</title>
+      <link>https://preview.mith.ro/pr-2/talks/lca13-gstreamer/</link>
+      <guid isPermaLink="false">mith.ro-talk-lca13-gstreamer</guid>
+      <pubDate>Mon, 28 Jan 2013 00:00:00 +0000</pubDate>
+      <description>LCA2013 · 28 Jan 2013 · recording: https://youtu.be/RDsIdXrIHVQ</description>
+    </item>
+    <item>
+      <title>Other things!</title>
+      <link>https://preview.mith.ro/pr-2/talks/pyconau12-other/</link>
+      <guid isPermaLink="false">mith.ro-talk-pyconau12-other</guid>
+      <pubDate>Sun, 19 Aug 2012 00:00:00 +0000</pubDate>
+      <description>PyCon AU 2012 · 19 Aug 2012</description>
+    </item>
+    <item>
+      <title>python-datetime-tz</title>
+      <link>https://preview.mith.ro/pr-2/talks/pyconau12-datetime-tz/</link>
+      <guid isPermaLink="false">mith.ro-talk-pyconau12-datetime-tz</guid>
+      <pubDate>Sun, 19 Aug 2012 00:00:00 +0000</pubDate>
+      <description>PyCon AU 2012 (Hobart) — lightning talk (inferred; not SyPy) · 19 Aug 2012</description>
+    </item>
+    <item>
+      <title>PyCon US live streaming</title>
+      <link>https://preview.mith.ro/pr-2/talks/pyconus12-streaming/</link>
+      <guid isPermaLink="false">mith.ro-talk-pyconus12-streaming</guid>
+      <pubDate>Sun, 11 Mar 2012 00:00:00 +0000</pubDate>
+      <description>PyCon US 2012 (Santa Clara) · 11 Mar 2012</description>
+    </item>
+    <item>
+      <title>Making video streaming interactive</title>
+      <link>https://preview.mith.ro/pr-2/talks/lca12-streaming/</link>
+      <guid isPermaLink="false">mith.ro-talk-lca12-streaming</guid>
+      <pubDate>Thu, 19 Jan 2012 00:00:00 +0000</pubDate>
+      <description>LCA 2012 · 19 Jan 2012 · recording: https://youtu.be/rCoCRmcrPlM</description>
+    </item>
+    <item>
+      <title>Lightning talk</title>
+      <link>https://preview.mith.ro/pr-2/talks/pyconau11-lightning/</link>
+      <guid isPermaLink="false">mith.ro-talk-pyconau11-lightning</guid>
+      <pubDate>Mon, 01 Aug 2011 00:00:00 +0000</pubDate>
+      <description>PyCon AU · Aug 2011 · recording: https://youtu.be/XlsaALzn7No</description>
+    </item>
+    <item>
+      <title>Write a game in 5 minutes</title>
+      <link>https://preview.mith.ro/pr-2/talks/goog09-game5min/</link>
+      <guid isPermaLink="false">mith.ro-talk-goog09-game5min</guid>
+      <pubDate>Wed, 01 Jul 2009 00:00:00 +0000</pubDate>
+      <description>Google Internal · Jul 2009 · recording: https://youtu.be/QX3x92NsCTY</description>
+    </item>
+    <item>
+      <title>(Literal) World Domination</title>
+      <link>https://preview.mith.ro/pr-2/talks/osdc08-domination/</link>
+      <guid isPermaLink="false">mith.ro-talk-osdc08-domination</guid>
+      <pubDate>Mon, 01 Dec 2008 00:00:00 +0000</pubDate>
+      <description>Open Source Developers&#39; Conference 2008 (OSDC), Sydney · Dec 2008</description>
+    </item>
+    <item>
+      <title>Making git usable with large media repositories</title>
+      <link>https://preview.mith.ro/pr-2/talks/gittogether08-git-media/</link>
+      <guid isPermaLink="false">mith.ro-talk-gittogether08-git-media</guid>
+      <pubDate>Wed, 01 Oct 2008 00:00:00 +0000</pubDate>
+      <description>GitTogether &#39;08, Googleplex, Mountain View · Oct 2008</description>
+    </item>
+    <item>
+      <title>Gaming for freedom</title>
+      <link>https://preview.mith.ro/pr-2/talks/goog08-gaming-freedom/</link>
+      <guid isPermaLink="false">mith.ro-talk-goog08-gaming-freedom</guid>
+      <pubDate>Thu, 05 Jun 2008 00:00:00 +0000</pubDate>
+      <description>Google Tech Talk · 5 Jun 2008 · recording: https://youtu.be/ekrypMxEB44</description>
+    </item>
+    <item>
+      <title>The best things in life are free</title>
+      <link>https://preview.mith.ro/pr-2/talks/freeplay07-free/</link>
+      <guid isPermaLink="false">mith.ro-talk-freeplay07-free</guid>
+      <pubDate>Sat, 18 Aug 2007 00:00:00 +0000</pubDate>
+      <description>FreePlay — Independent Game Developers Conference, ACMI Melbourne · 18 Aug 2007</description>
+    </item>
+  </channel>
+</rss>
